@@ -20,5 +20,5 @@ Status of project:
   - app security should be constant priority
 * Local Hospital possible first implementation outside TESC
 * Revenue stream could be based on installation, training and consultation
-* Define 21st accessibility standard based on technology
+* Define 21st Century accessibility standard based on technology
 * InvisiSign could be implementation of this standard
