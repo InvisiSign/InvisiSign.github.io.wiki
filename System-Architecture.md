@@ -13,7 +13,7 @@
   * Offline Database
   * Routing Engine
 * Networking
- * Database Replication
+  * Database Replication
 
 ### Server
 * Database Management Console
