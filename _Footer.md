@@ -1,1 +1,1 @@
-[Home](./) | [Product Vision](Product-Vision) | [Technical Vision](Technical-Vision) | [Architecture](Technical-Architecture) | [Sprint Planning](Sprint-Planning)
+[Home](./) | [Product Vision](Product-Vision) | [Technical Vision](Technical-Vision) | [Architecture](System-Architecture) | [Sprint Planning](Sprint-Planning)
