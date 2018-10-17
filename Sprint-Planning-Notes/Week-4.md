@@ -1,6 +1,6 @@
 ### Sprint Planning Meeting
 
-October 15th 2018
+October 16th 2018 @ 17:30 PDT
 
 Present: Richard, Chris and Zack
 
