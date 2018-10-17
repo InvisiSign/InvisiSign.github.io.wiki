@@ -13,6 +13,7 @@ Status of project:
 * Can deliver first simple release with QR by _30th of October_
 * Arbitrary deadline
 * What should the QR Code contain - coordinates/vcard/url?
+* There is an [existing library](https://github.com/journeyapps/zxing-android-embedded) we can use for Android
 * Could handle multiple types if interface is well designed
 * Set up Wiki on GitHub
 * Concerns about security
