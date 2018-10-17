@@ -1,6 +1,3 @@
-## Sprint Planning Notes ##
-### 10/15/2018 ###
-
 Present: Richard, Chris and Zack
 
 Status of project:
@@ -17,7 +14,7 @@ Status of project:
 * Concerns about security
   - could run private instance of OSM
   - app security should be constant priority
-* St. Peter Hospital possible first implementation outside TESC
+* Local Hospital possible first implementation outside TESC
 * Revenue stream could be based on installation, training and consultation
 * Define 21st accessibility standard based on technology
 * InvisiSign could be implementation of this standard
