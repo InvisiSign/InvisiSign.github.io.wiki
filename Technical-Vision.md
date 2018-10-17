@@ -1,0 +1,1 @@
+InvisiSign uses minimal infrastructure to provide Indoor Localization and Navigation services to commodity smartphones. It does this by using a combination of beacons, signs and sensors. It has minimal power demands on both the user and infrastructure and can operate without an internet connection. It communicates with the user through speech recognition and synthesis.
