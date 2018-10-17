@@ -1,3 +1,7 @@
+### Sprint Planning Meeting
+
+October 15th 2018
+
 Present: Richard, Chris and Zack
 
 Status of project:
