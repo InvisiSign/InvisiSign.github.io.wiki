@@ -1,5 +1,5 @@
 Welcome to the InvisiSign project wiki!
 
-Read about the [Product Vision](Product-Vision) and [Technical Vision](Technical-Vision).
+Read about the [Product Vision](Product-Vision), [Technical Vision](Technical-Vision) and the [System Architecture](System-Architecture).
 
-Weekly sprint planning meeting notes will be posted [here](Sprint-Planning).
+Follow development through the weekly Sprint Planning [meeting notes](Sprint-Planning).
