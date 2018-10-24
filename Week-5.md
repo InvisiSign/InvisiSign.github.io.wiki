@@ -1,11 +1,8 @@
-### InvisiSign Project Sprint Planning Meeting
+### Sprint Planning Meeting
 
-Present: Richard, Michelle, Chris, Zach, Morrrisey, EJ and ...
+Present: Richard, Michelle, Chris, Zach
 
 Current status:
-
-* ... talked about their student debt app
-
 * Mostly worked on making the existing code testable
 * Integrated QR Code reader
 * Needs some refinement - motion seems to be an issue
@@ -16,9 +13,6 @@ Current status:
 * Using OSM for base map data
 * Giving OSM workshop tomorrow @ computer club
 * Still working on release for the 30th
-
-- Michelle needs to set up Android Studio
-- What will the QR code say when it finds a code
-
-- Zack working with Sign guy, needs a number for hours
-- Zack working on getting testers for the app
+* Z asked what will the QR code say when it finds a code
+* Z working with Sign guy, needs a number for hours
+- Z working on getting testers for the app
