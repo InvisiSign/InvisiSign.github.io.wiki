@@ -15,4 +15,4 @@ Current status:
 * Still working on release for the 30th
 * Z asked what will the QR code say when it finds a code
 * Z working with Sign guy, needs a number for hours
-- Z working on getting testers for the app
+* Z working on getting testers for the app
