@@ -1,6 +1,6 @@
 ### Sprint Planning Meeting
 
-Present: Richard, Michelle, Chris, Zach
+Present: Richard, Michelle, Chris, Geddy, Zach
 
 Current status:
 * Mostly worked on making the existing code testable
