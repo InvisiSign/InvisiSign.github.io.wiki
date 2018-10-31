@@ -1,4 +1,4 @@
-InvisiSign Sprint Planning Meeting
+## Sprint Planning Meeting
 
 Present: Geddy, Zack, Chris
 
