@@ -11,3 +11,10 @@ Python tools for manipulating InvisiSign map data
 
 ### Polygon Layer fields
 
+| Field    | Type   | OSM      | Navatar | Example |
+|----------|--------|----------|---------|---------|
+| name     | string |          | name    | LIBRARY |
+| level    | int    |          | level   | 1       |
+| indoor   | string | indoor   |         | door    |
+| ref      | string | ref      |         |         |
+| building | string | building |         | yes     |
