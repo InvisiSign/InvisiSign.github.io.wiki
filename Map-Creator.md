@@ -8,8 +8,11 @@ Points represent Landmarks
 |--------|--------|--------|---------|---------|
 | name   | string |        | name    | 2600S   |
 | type   | string |        | type    | DOOR    |
-| level  | int    |        | level   | 1       |
+| level  | int    | level  | level   | 1       |
 | indoor | string | indoor |         | door    |
+| weelchair | string | weelchair| | yes |
+| amenity | string | amenity | | toilets |
+| access | string | access | | public |
 
 ### Polygon Layer fields
 
@@ -19,6 +22,6 @@ Polygons represent both Buildings and Navigable Areas
 |----------|--------|----------|---------|---------|
 | name     | string |          | name    | LIBRARY |
 | level    | int    |          | level   | 1       |
-| indoor   | string | indoor   |         | door    |
+| indoor   | string | indoor   |         | area    |
 | ref      | string | ref      |         | 2600    |
 | building | string | building |         | yes     |
