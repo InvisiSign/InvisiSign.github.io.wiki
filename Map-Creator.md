@@ -10,13 +10,13 @@ Points represent Landmarks
 | type   | string |        | type    | DOOR    |
 | level  | int    | level  | level   | 1       |
 | indoor | string | indoor |         | door    |
-| weelchair | string | weelchair| | yes |
-| amenity | string | amenity | | toilets |
-| access | string | access | | public |
+| wheelchair | string | wheelchair |   | yes     |
+| amenity | string | amenity |       | toilets |
+| access | string | access |         | public  |
 
 ### Polygon Layer fields
 
-Polygons represent both Buildings and Navigable Areas
+Polygons represent both Buildings and Navigable Areas  
 
 | Field    | Type   | OSM      | Navatar | Example |
 |----------|--------|----------|---------|---------|
