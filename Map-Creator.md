@@ -20,5 +20,5 @@ Polygons represent both Buildings and Navigable Areas
 | name     | string |          | name    | LIBRARY |
 | level    | int    |          | level   | 1       |
 | indoor   | string | indoor   |         | door    |
-| ref      | string | ref      |         |         |
+| ref      | string | ref      |         | 2600    |
 | building | string | building |         | yes     |
