@@ -2,6 +2,8 @@ Python tools for manipulating InvisiSign map data
 
 ### Point Layer fields
 
+Points represent Landmarks
+
 | Field  | Type   | OSM    | Navatar | Example |
 |--------|--------|--------|---------|---------|
 | name   | string |        | name    | 2600S   |
@@ -10,6 +12,8 @@ Python tools for manipulating InvisiSign map data
 | indoor | string | indoor |         | door    |
 
 ### Polygon Layer fields
+
+Polygons represent both Buildings and Navigable Areas
 
 | Field    | Type   | OSM      | Navatar | Example |
 |----------|--------|----------|---------|---------|
