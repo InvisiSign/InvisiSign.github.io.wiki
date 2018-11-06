@@ -9,7 +9,7 @@ The import tool generates a pair of Shapefile layers which contain the Navigable
 ### Exporting
 The export tool scans all of the available vector layers in the active project and generates map files for all of the buildings that it encounters.
 
-The following tables
+The following tables show the fields that the layer must contain and how they map to the Protocol Buffer messages and OSM features.
 
 #### Point Layer fields
 
