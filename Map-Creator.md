@@ -9,5 +9,5 @@ Python tools for manipulating InvisiSign map data
 | level  | int    |        | level   | 1       |
 | indoor | string | indoor |         | door    |
 
-###Polygon Layer fields
+### Polygon Layer fields
 
