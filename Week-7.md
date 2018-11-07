@@ -13,5 +13,6 @@ Present: Richard, Geddy, Chris, Zack
 * Ability to revise navigation history for current navigation
 * Android Gestures for better navigation
 * Bluetooth Beacon module has a lot of functionality
+* Homing beep or notification
 * Getting simple beacons made
 * Need new name for InvisiSign
