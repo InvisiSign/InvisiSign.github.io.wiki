@@ -1,2 +1,2 @@
-## Sprint Planning Meeting
+### Sprint Planning Meeting
 
