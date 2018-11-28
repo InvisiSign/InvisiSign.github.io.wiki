@@ -1,4 +1,7 @@
 ### Sprint Planning Meeting
+
+Present: Richard, Chris, Zack
+
 - Almost finished refactoring, result is much more modular and loosely coupled
 - Demonstration 12th of December
 - Next deadlines:
