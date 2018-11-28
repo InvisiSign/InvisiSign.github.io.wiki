@@ -1,1 +1,1 @@
-## Spring Planning Meeting
+## Sprint Planning Meeting
